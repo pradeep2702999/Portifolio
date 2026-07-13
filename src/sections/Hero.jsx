@@ -84,10 +84,12 @@ export default function Hero() {
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-8">
               <a
                 href={heroData.resumeUrl}
-                download="Pradeep_Kattamuri_Resume.pdf"
+                {...(heroData.resumeUrl.startsWith("http")
+                  ? { target: "_blank", rel: "noopener noreferrer" }
+                  : { download: "Pradeep_Kattamuri_Resume.pdf" })}
                 className="w-full sm:w-auto px-8 py-3.5 rounded-xl font-display font-semibold transition-all duration-300 text-center text-white bg-gradient-to-r from-cyan-accent to-purple-accent hover:shadow-[0_0_20px_rgba(6,182,212,0.4)] border border-transparent hover-trigger cursor-none"
               >
-                Download Resume
+                {heroData.resumeUrl.startsWith("http") ? "View Resume" : "Download Resume"}
               </a>
               <a
                 href="#contact"

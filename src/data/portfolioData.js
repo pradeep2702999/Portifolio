@@ -22,7 +22,7 @@ export const heroData = {
     { name: "LeetCode", url: "https://leetcode.com/u/kattamuri_pradeep/", icon: SiLeetcode, color: "hover:text-yellow-500" },
     { name: "Email", url: "mailto:[pradeepkattamuri1@gmail.com]", icon: FaEnvelope, color: "hover:text-red-400" }
   ],
-  resumeUrl: "/src/assets/resume.pdf"
+  resumeUrl: "https://drive.google.com/file/d/1YuQDyndjaiphGF15PbKHhM8vCd61HH6Y/view?usp=sharing"
 }; export const aboutData = {
   bio: "I'm a Computer Science student passionate about Full-Stack Development and Artificial Intelligence. I enjoy building scalable web applications and solving challenging problems through technology. With experience in the MERN stack, PostgreSQL, Python, and Machine Learning, I'm continuously learning and improving my skills in Data Structures and Algorithms."
 };
