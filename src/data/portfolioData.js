@@ -4,6 +4,14 @@ import {
 import { SiLeetcode, SiTypescript, SiVercel, SiPostgresql, SiPostman, SiMongodb, SiExpress, SiTensorflow, SiPython, SiCplusplus, SiFlask, SiSqlite, SiMysql, SiReact, SiTailwindcss, SiGit, SiLinux, SiHtml5, SiCss, SiJavascript, SiPandas, SiNumpy, SiScikitlearn, SiKeras } from "react-icons/si";
 import { DiVisualstudio } from "react-icons/di";
 import hackathonImg1 from "../assets/hackathon_1.png";
+import hackathonImg2 from "../assets/hackathon_2.png";
+import hackathonImg3 from "../assets/hackathon_3.png";
+import diagnoImg1 from "../assets/diagno_1.png";
+import diagnoImg2 from "../assets/diagno_2.png";
+import diagnoImg3 from "../assets/diagno_3.png";
+import secondbrainImg1 from "../assets/secondbrain_1.png";
+import secondbrainImg2 from "../assets/secondbrain_2.png";
+import secondbrainImg3 from "../assets/secondbrain_3.png";
 
 export const heroData = {
   name: "Pradeep Kattamuri",
@@ -99,13 +107,9 @@ export const projectsData = [
     title: "Diagno-AI Healthcare Prediction Platform",
     description: "A comprehensive healthcare platform built with the MERN stack that integrates AI-powered diagnostic support, secure patient management, and prediction tracking into a seamless user experience.",
     tech: ["Python", "React", "Node.js", "Express.js", "MongoDB", "TensorFlow", "CNN", "InceptionResNet", "JWT"],
-    github: "https://github.com/GVBharadwaj18/Diagno",
+    github: "https://github.com/pradeep2702999/Diagno",
     demo: "https://diagno-ochre.vercel.app/",
-    images: [
-      "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=800&q=80"
-    ],
+    images: [diagnoImg1, diagnoImg2, diagnoImg3],
     features: [
       "AI-powered prediction for Breast Cancer, Lung Cancer, Diabetes, and Heart Disease",
       "Secure authentication and patient profile management",
@@ -122,8 +126,8 @@ export const projectsData = [
     demo: "https://demo.com",
     images: [
       hackathonImg1,
-      "https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
+      hackathonImg2,
+      hackathonImg3
     ],
     features: [
       "Secure authentication and team creation",
@@ -140,9 +144,9 @@ export const projectsData = [
     github: "https://github.com/pradeep2702999/Second-brain",
     demo: "https://demo.com",
     images: [
-      "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80"
+      secondbrainImg1,
+      secondbrainImg2,
+      secondbrainImg3
     ],
     features: [
       "Secure authentication with JWT and protected routes",
